@@ -1,0 +1,22 @@
+# RAG-Based Semester Course Advisor
+# Python 3.10 or newer
+
+# PDF parsing
+pymupdf>=1.23
+
+# Embeddings and vector search
+sentence-transformers>=2.7
+faiss-cpu>=1.7.4
+
+# Data handling
+pandas>=2.0
+numpy>=1.24
+
+# Chatbot (Qwen2.5-0.5B-Instruct)
+transformers>=4.40
+accelerate>=0.30
+torch>=2.1
+
+# Running the notebook outside Colab
+notebook>=7.0
+ipykernel>=6.0
