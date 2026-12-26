@@ -1,0 +1,22 @@
+{
+  "source_title": "Alexandria University Faculty of Computers and Data Science Internal Bylaw, March 2019",
+  "source_file": "El-Lay7a (1).pdf",
+  "target_program": "Intelligent Systems",
+  "embedding_model": "intfloat/multilingual-e5-small",
+  "pdf_page_ranges": {
+    "registration_rules": [
+      7,
+      13
+    ],
+    "program_study_plan": [
+      25,
+      27
+    ],
+    "course_descriptions": [
+      38,
+      54
+    ]
+  },
+  "similarity": "inner product over L2-normalized vectors (cosine similarity)",
+  "scope": "retrieval stage only"
+}
