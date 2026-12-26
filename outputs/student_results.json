@@ -1,0 +1,760 @@
+[
+  {
+    "student": "Student 1 - Normal, first year",
+    "input": {
+      "name": "Student 1 - Normal, first year",
+      "next": [
+        1,
+        2
+      ],
+      "cgpa": 3.2,
+      "interests": [
+        "artificial intelligence",
+        "data"
+      ],
+      "strengths": [
+        "math"
+      ],
+      "desired_credits": 17,
+      "requested": [],
+      "level": 1
+    },
+    "passed_courses": 6,
+    "rule_evidence": [
+      {
+        "source": "El-Lay7a.pdf — printed page 25",
+        "chunk_id": "pdf26_study_plan_1",
+        "similarity": 0.842
+      },
+      {
+        "source": "El-Lay7a.pdf — printed page 26",
+        "chunk_id": "pdf27_study_plan_1",
+        "similarity": 0.833
+      },
+      {
+        "source": "El-Lay7a.pdf — printed page 24",
+        "chunk_id": "pdf25_study_plan_1",
+        "similarity": 0.83
+      }
+    ],
+    "profile_evidence": [
+      {
+        "source": "El-Lay7a.pdf — printed page 38",
+        "chunk_id": "pdf39_course_description_3_1",
+        "similarity": 0.872
+      },
+      {
+        "source": "El-Lay7a.pdf — printed page 26",
+        "chunk_id": "pdf27_study_plan_1",
+        "similarity": 0.867
+      },
+      {
+        "source": "El-Lay7a.pdf — printed page 24",
+        "chunk_id": "pdf25_study_plan_1",
+        "similarity": 0.866
+      }
+    ],
+    "flags": [
+      "Normal maximum is 19 credits (Article 10, printed page 8).",
+      "Design assumption (not a bylaw rule): courses from levels above the student's next level are not suggested unless the student asks for them.",
+      "Design assumption (not a bylaw rule): electives are suggested only for the elective slots of the student's own next semester (study plan, printed pp. 24-26).",
+      "NOT CHECKED: which courses are offered this semester (Article 13-A).",
+      "NOT CHECKED: timetable conflicts (no timetable in the knowledge base).",
+      "Registration is valid only after academic-advisor approval (Article 12, printed page 9)."
+    ],
+    "accepted": [
+      {
+        "course": "02-24-00109 Introduction to Artificial Intelligence",
+        "credits": 3,
+        "reason": "it is in your study plan for this semester; strong match with your interests (similarity 0.88); all prerequisites passed",
+        "sources": [
+          "course description, printed page 38 [pdf39_course_description_3_1]",
+          "study plan, printed page 24"
+        ]
+      },
+      {
+        "course": "02-24-00108 Data Structures and Algorithms",
+        "credits": 3,
+        "reason": "it is in your study plan for this semester; strong match with your interests (similarity 0.86); all prerequisites passed",
+        "sources": [
+          "course description, printed page 38 [pdf39_course_description_2_1]",
+          "study plan, printed page 24"
+        ]
+      },
+      {
+        "course": "02-24-00106 Probability and Statistics I",
+        "credits": 3,
+        "reason": "it is in your study plan for this semester; strong match with your interests (similarity 0.83); no prerequisites",
+        "sources": [
+          "course description, printed page 37 [pdf38_course_description_7_1]",
+          "study plan, printed page 24"
+        ]
+      },
+      {
+        "course": "02-24-00107 Discrete Structures",
+        "credits": 3,
+        "reason": "it is in your study plan for this semester; no prerequisites",
+        "sources": [
+          "course description, printed page 37 [pdf38_course_description_8_1]",
+          "study plan, printed page 24"
+        ]
+      },
+      {
+        "course": "02-24-00110 Programming II",
+        "credits": 3,
+        "reason": "it is in your study plan for this semester; all prerequisites passed",
+        "sources": [
+          "course description, printed page 38 [pdf39_course_description_4_1]",
+          "study plan, printed page 24"
+        ]
+      },
+      {
+        "course": "Innovation & Entrepreneurship",
+        "credits": 2,
+        "reason": "it is in your study plan for this semester; no prerequisites",
+        "sources": [
+          "no description chunk",
+          "study plan, printed page 24"
+        ]
+      }
+    ],
+    "rejected": [],
+    "total_credits": 17,
+    "target_credits": 17,
+    "credit_limit": 19,
+    "generated_from": "printed report of the notebook run (cell 'Run the six students')"
+  },
+  {
+    "student": "Student 2 - Unmet prerequisite",
+    "input": {
+      "name": "Student 2 - Unmet prerequisite",
+      "next": [
+        1,
+        2
+      ],
+      "cgpa": 2.8,
+      "interests": [
+        "algorithms"
+      ],
+      "strengths": [],
+      "desired_credits": 15,
+      "requested": [
+        "02-24-00108"
+      ],
+      "level": 1
+    },
+    "passed_courses": 5,
+    "rule_evidence": [
+      {
+        "source": "El-Lay7a.pdf — printed page 25",
+        "chunk_id": "pdf26_study_plan_1",
+        "similarity": 0.842
+      },
+      {
+        "source": "El-Lay7a.pdf — printed page 26",
+        "chunk_id": "pdf27_study_plan_1",
+        "similarity": 0.833
+      },
+      {
+        "source": "El-Lay7a.pdf — printed page 24",
+        "chunk_id": "pdf25_study_plan_1",
+        "similarity": 0.83
+      }
+    ],
+    "profile_evidence": [
+      {
+        "source": "El-Lay7a.pdf — printed page 39",
+        "chunk_id": "pdf40_course_description_6_1",
+        "similarity": 0.861
+      },
+      {
+        "source": "El-Lay7a.pdf — printed page 38",
+        "chunk_id": "pdf39_course_description_2_1",
+        "similarity": 0.854
+      },
+      {
+        "source": "El-Lay7a.pdf — printed page 26",
+        "chunk_id": "pdf27_study_plan_1",
+        "similarity": 0.844
+      }
+    ],
+    "flags": [
+      "Normal maximum is 19 credits (Article 10, printed page 8).",
+      "Only 14 of 15 target credits could be filled with eligible courses.",
+      "Design assumption (not a bylaw rule): courses from levels above the student's next level are not suggested unless the student asks for them.",
+      "Design assumption (not a bylaw rule): electives are suggested only for the elective slots of the student's own next semester (study plan, printed pp. 24-26).",
+      "NOT CHECKED: which courses are offered this semester (Article 13-A).",
+      "NOT CHECKED: timetable conflicts (no timetable in the knowledge base).",
+      "Registration is valid only after academic-advisor approval (Article 12, printed page 9)."
+    ],
+    "accepted": [
+      {
+        "course": "02-24-00109 Introduction to Artificial Intelligence",
+        "credits": 3,
+        "reason": "it is in your study plan for this semester; strong match with your interests (similarity 0.84); all prerequisites passed",
+        "sources": [
+          "course description, printed page 38 [pdf39_course_description_3_1]",
+          "study plan, printed page 24"
+        ]
+      },
+      {
+        "course": "02-24-00106 Probability and Statistics I",
+        "credits": 3,
+        "reason": "it is in your study plan for this semester; strong match with your interests (similarity 0.82); no prerequisites",
+        "sources": [
+          "course description, printed page 37 [pdf38_course_description_7_1]",
+          "study plan, printed page 24"
+        ]
+      },
+      {
+        "course": "02-24-00107 Discrete Structures",
+        "credits": 3,
+        "reason": "it is in your study plan for this semester; no prerequisites",
+        "sources": [
+          "course description, printed page 37 [pdf38_course_description_8_1]",
+          "study plan, printed page 24"
+        ]
+      },
+      {
+        "course": "Innovation & Entrepreneurship",
+        "credits": 2,
+        "reason": "it is in your study plan for this semester; no prerequisites",
+        "sources": [
+          "no description chunk",
+          "study plan, printed page 24"
+        ]
+      },
+      {
+        "course": "02-24-00105 Programming I",
+        "credits": 3,
+        "reason": "strong match with your interests (similarity 0.83); no prerequisites",
+        "sources": [
+          "course description, printed page 37 [pdf38_course_description_6_1]",
+          "study plan, printed page 24"
+        ]
+      }
+    ],
+    "rejected": [
+      {
+        "course": "02-24-00108 Data Structures and Algorithms",
+        "reason": "Unmet prerequisite: Programming I (02-24-00105) (Article 13-C, printed page 9)."
+      },
+      {
+        "course": "02-24-00110 Programming II",
+        "reason": "Unmet prerequisite: Programming I (02-24-00105) (Article 13-C, printed page 9)."
+      }
+    ],
+    "total_credits": 14,
+    "target_credits": 15,
+    "credit_limit": 19,
+    "generated_from": "printed report of the notebook run (cell 'Run the six students')"
+  },
+  {
+    "student": "Student 3 - Too many credits",
+    "input": {
+      "name": "Student 3 - Too many credits",
+      "next": [
+        1,
+        2
+      ],
+      "cgpa": 3.6,
+      "interests": [
+        "programming"
+      ],
+      "strengths": [
+        "programming"
+      ],
+      "desired_credits": 30,
+      "requested": [],
+      "level": 1
+    },
+    "passed_courses": 6,
+    "rule_evidence": [
+      {
+        "source": "El-Lay7a.pdf — printed page 25",
+        "chunk_id": "pdf26_study_plan_1",
+        "similarity": 0.834
+      },
+      {
+        "source": "El-Lay7a.pdf — printed page 26",
+        "chunk_id": "pdf27_study_plan_1",
+        "similarity": 0.826
+      },
+      {
+        "source": "El-Lay7a.pdf — printed page 11",
+        "chunk_id": "pdf12_registration_rule_1",
+        "similarity": 0.825
+      }
+    ],
+    "profile_evidence": [
+      {
+        "source": "El-Lay7a.pdf — printed page 37",
+        "chunk_id": "pdf38_course_description_6_1",
+        "similarity": 0.883
+      },
+      {
+        "source": "El-Lay7a.pdf — printed page 38",
+        "chunk_id": "pdf39_course_description_4_1",
+        "similarity": 0.872
+      },
+      {
+        "source": "El-Lay7a.pdf — printed page 40",
+        "chunk_id": "pdf41_course_description_3_1",
+        "similarity": 0.868
+      }
+    ],
+    "flags": [
+      "CGPA 3.6 >= 3.333: max raised to 21 credits (Article 10, printed page 8).",
+      "Requested 30 credits but the limit is 21: target lowered to 21.",
+      "Only 17 of 21 target credits could be filled with eligible courses.",
+      "Design assumption (not a bylaw rule): courses from levels above the student's next level are not suggested unless the student asks for them.",
+      "Design assumption (not a bylaw rule): electives are suggested only for the elective slots of the student's own next semester (study plan, printed pp. 24-26).",
+      "NOT CHECKED: which courses are offered this semester (Article 13-A).",
+      "NOT CHECKED: timetable conflicts (no timetable in the knowledge base).",
+      "Registration is valid only after academic-advisor approval (Article 12, printed page 9)."
+    ],
+    "accepted": [
+      {
+        "course": "02-24-00110 Programming II",
+        "credits": 3,
+        "reason": "it is in your study plan for this semester; strong match with your interests (similarity 0.87); all prerequisites passed",
+        "sources": [
+          "course description, printed page 38 [pdf39_course_description_4_1]",
+          "study plan, printed page 24"
+        ]
+      },
+      {
+        "course": "02-24-00108 Data Structures and Algorithms",
+        "credits": 3,
+        "reason": "it is in your study plan for this semester; strong match with your interests (similarity 0.84); all prerequisites passed",
+        "sources": [
+          "course description, printed page 38 [pdf39_course_description_2_1]",
+          "study plan, printed page 24"
+        ]
+      },
+      {
+        "course": "02-24-00109 Introduction to Artificial Intelligence",
+        "credits": 3,
+        "reason": "it is in your study plan for this semester; strong match with your interests (similarity 0.84); all prerequisites passed",
+        "sources": [
+          "course description, printed page 38 [pdf39_course_description_3_1]",
+          "study plan, printed page 24"
+        ]
+      },
+      {
+        "course": "02-24-00106 Probability and Statistics I",
+        "credits": 3,
+        "reason": "it is in your study plan for this semester; no prerequisites",
+        "sources": [
+          "course description, printed page 37 [pdf38_course_description_7_1]",
+          "study plan, printed page 24"
+        ]
+      },
+      {
+        "course": "02-24-00107 Discrete Structures",
+        "credits": 3,
+        "reason": "it is in your study plan for this semester; no prerequisites",
+        "sources": [
+          "course description, printed page 37 [pdf38_course_description_8_1]",
+          "study plan, printed page 24"
+        ]
+      },
+      {
+        "course": "Innovation & Entrepreneurship",
+        "credits": 2,
+        "reason": "it is in your study plan for this semester; no prerequisites",
+        "sources": [
+          "no description chunk",
+          "study plan, printed page 24"
+        ]
+      }
+    ],
+    "rejected": [],
+    "total_credits": 17,
+    "target_credits": 21,
+    "credit_limit": 21,
+    "generated_from": "printed report of the notebook run (cell 'Run the six students')"
+  },
+  {
+    "student": "Student 4 - Second year, machine-learning interest",
+    "input": {
+      "name": "Student 4 - Second year, machine-learning interest",
+      "next": [
+        2,
+        3
+      ],
+      "cgpa": 3.0,
+      "interests": [
+        "machine learning",
+        "data"
+      ],
+      "strengths": [
+        "programming"
+      ],
+      "desired_credits": 17,
+      "requested": [],
+      "level": 2
+    },
+    "passed_courses": 12,
+    "rule_evidence": [
+      {
+        "source": "El-Lay7a.pdf — printed page 25",
+        "chunk_id": "pdf26_study_plan_1",
+        "similarity": 0.842
+      },
+      {
+        "source": "El-Lay7a.pdf — printed page 26",
+        "chunk_id": "pdf27_study_plan_1",
+        "similarity": 0.833
+      },
+      {
+        "source": "El-Lay7a.pdf — printed page 24",
+        "chunk_id": "pdf25_study_plan_1",
+        "similarity": 0.83
+      }
+    ],
+    "profile_evidence": [
+      {
+        "source": "El-Lay7a.pdf — printed page 26",
+        "chunk_id": "pdf27_study_plan_1",
+        "similarity": 0.873
+      },
+      {
+        "source": "El-Lay7a.pdf — printed page 25",
+        "chunk_id": "pdf26_study_plan_1",
+        "similarity": 0.871
+      },
+      {
+        "source": "El-Lay7a.pdf — printed page 39",
+        "chunk_id": "pdf40_course_description_2_1",
+        "similarity": 0.868
+      }
+    ],
+    "flags": [
+      "Normal maximum is 19 credits (Article 10, printed page 8).",
+      "Only 15 of 17 target credits could be filled with eligible courses.",
+      "1 University Elective slot(s) (2 credits each) left open: the bylaw gives no list of university-elective courses, so none can be recommended.",
+      "Design assumption (not a bylaw rule): courses from levels above the student's next level are not suggested unless the student asks for them.",
+      "Design assumption (not a bylaw rule): electives are suggested only for the elective slots of the student's own next semester (study plan, printed pp. 24-26).",
+      "NOT CHECKED: which courses are offered this semester (Article 13-A).",
+      "NOT CHECKED: timetable conflicts (no timetable in the knowledge base).",
+      "Registration is valid only after academic-advisor approval (Article 12, printed page 9)."
+    ],
+    "accepted": [
+      {
+        "course": "02-24-03202 Operations Research",
+        "credits": 3,
+        "reason": "it is in your study plan for this semester; strong match with your interests (similarity 0.84); all prerequisites passed",
+        "sources": [
+          "course description, printed page 50 [pdf51_course_description_3_1]",
+          "study plan, printed page 24"
+        ]
+      },
+      {
+        "course": "02-24-00203 Numerical Computations",
+        "credits": 3,
+        "reason": "it is in your study plan for this semester; strong match with your interests (similarity 0.84); all prerequisites passed",
+        "sources": [
+          "course description, printed page 38 [pdf39_course_description_7_1]",
+          "study plan, printed page 24"
+        ]
+      },
+      {
+        "course": "02-24-00202 Introduction to Databases",
+        "credits": 3,
+        "reason": "it is in your study plan for this semester; all prerequisites passed",
+        "sources": [
+          "course description, printed page 38 [pdf39_course_description_6_1]",
+          "study plan, printed page 24"
+        ]
+      },
+      {
+        "course": "02-24-03201 Smart Systems and Computational",
+        "credits": 3,
+        "reason": "it is in your study plan for this semester; all prerequisites passed",
+        "sources": [
+          "course description, printed page 50 [pdf51_course_description_2_1]",
+          "study plan, printed page 24"
+        ]
+      },
+      {
+        "course": "02-24-00201 Probability and Statistics II",
+        "credits": 3,
+        "reason": "it is in your study plan for this semester; all prerequisites passed",
+        "sources": [
+          "course description, printed page 38 [pdf39_course_description_5_1]",
+          "study plan, printed page 24"
+        ]
+      }
+    ],
+    "rejected": [
+      {
+        "course": "02-24-00206 Data Mining and Analytics",
+        "reason": "Unmet prerequisite: Probability and Statistics II (02-24-00201) (Article 13-C, printed page 9)."
+      },
+      {
+        "course": "02-24-00205 Machine Learning",
+        "reason": "Eligible, but adding it would exceed the credit target of 17."
+      }
+    ],
+    "total_credits": 15,
+    "target_credits": 17,
+    "credit_limit": 19,
+    "generated_from": "printed report of the notebook run (cell 'Run the six students')"
+  },
+  {
+    "student": "Student 5 - Course not in knowledge base",
+    "input": {
+      "name": "Student 5 - Course not in knowledge base",
+      "next": [
+        2,
+        3
+      ],
+      "cgpa": 2.5,
+      "interests": [
+        "security"
+      ],
+      "strengths": [],
+      "desired_credits": 15,
+      "requested": [
+        "02-24-09999"
+      ],
+      "level": 2
+    },
+    "passed_courses": 12,
+    "rule_evidence": [
+      {
+        "source": "El-Lay7a.pdf — printed page 25",
+        "chunk_id": "pdf26_study_plan_1",
+        "similarity": 0.842
+      },
+      {
+        "source": "El-Lay7a.pdf — printed page 26",
+        "chunk_id": "pdf27_study_plan_1",
+        "similarity": 0.833
+      },
+      {
+        "source": "El-Lay7a.pdf — printed page 24",
+        "chunk_id": "pdf25_study_plan_1",
+        "similarity": 0.83
+      }
+    ],
+    "profile_evidence": [
+      {
+        "source": "El-Lay7a.pdf — printed page 25",
+        "chunk_id": "pdf26_study_plan_1",
+        "similarity": 0.825
+      },
+      {
+        "source": "El-Lay7a.pdf — printed page 51",
+        "chunk_id": "pdf52_course_description_4_1",
+        "similarity": 0.821
+      },
+      {
+        "source": "El-Lay7a.pdf — printed page 26",
+        "chunk_id": "pdf27_study_plan_1",
+        "similarity": 0.821
+      }
+    ],
+    "flags": [
+      "Normal maximum is 19 credits (Article 10, printed page 8).",
+      "Requested course 02-24-09999 is not in the knowledge base: cannot be checked, so it is not recommended.",
+      "1 University Elective slot(s) (2 credits each) left open: the bylaw gives no list of university-elective courses, so none can be recommended.",
+      "Design assumption (not a bylaw rule): courses from levels above the student's next level are not suggested unless the student asks for them.",
+      "Design assumption (not a bylaw rule): electives are suggested only for the elective slots of the student's own next semester (study plan, printed pp. 24-26).",
+      "NOT CHECKED: which courses are offered this semester (Article 13-A).",
+      "NOT CHECKED: timetable conflicts (no timetable in the knowledge base).",
+      "Registration is valid only after academic-advisor approval (Article 12, printed page 9)."
+    ],
+    "accepted": [
+      {
+        "course": "02-24-00202 Introduction to Databases",
+        "credits": 3,
+        "reason": "it is in your study plan for this semester; strong match with your interests (similarity 0.79); all prerequisites passed",
+        "sources": [
+          "course description, printed page 38 [pdf39_course_description_6_1]",
+          "study plan, printed page 24"
+        ]
+      },
+      {
+        "course": "02-24-00201 Probability and Statistics II",
+        "credits": 3,
+        "reason": "it is in your study plan for this semester; strong match with your interests (similarity 0.79); all prerequisites passed",
+        "sources": [
+          "course description, printed page 38 [pdf39_course_description_5_1]",
+          "study plan, printed page 24"
+        ]
+      },
+      {
+        "course": "02-24-03201 Smart Systems and Computational",
+        "credits": 3,
+        "reason": "it is in your study plan for this semester; all prerequisites passed",
+        "sources": [
+          "course description, printed page 50 [pdf51_course_description_2_1]",
+          "study plan, printed page 24"
+        ]
+      },
+      {
+        "course": "02-24-03202 Operations Research",
+        "credits": 3,
+        "reason": "it is in your study plan for this semester; all prerequisites passed",
+        "sources": [
+          "course description, printed page 50 [pdf51_course_description_3_1]",
+          "study plan, printed page 24"
+        ]
+      },
+      {
+        "course": "02-24-00203 Numerical Computations",
+        "credits": 3,
+        "reason": "it is in your study plan for this semester; all prerequisites passed",
+        "sources": [
+          "course description, printed page 38 [pdf39_course_description_7_1]",
+          "study plan, printed page 24"
+        ]
+      }
+    ],
+    "rejected": [
+      {
+        "course": "02-24-00206 Data Mining and Analytics",
+        "reason": "Unmet prerequisite: Probability and Statistics II (02-24-00201) (Article 13-C, printed page 9)."
+      },
+      {
+        "course": "02-24-00204 Cloud Computing",
+        "reason": "Eligible, but adding it would exceed the credit target of 15."
+      }
+    ],
+    "total_credits": 15,
+    "target_credits": 15,
+    "credit_limit": 19,
+    "generated_from": "printed report of the notebook run (cell 'Run the six students')"
+  },
+  {
+    "student": "Student 6 - Third year, faculty electives",
+    "input": {
+      "name": "Student 6 - Third year, faculty electives",
+      "next": [
+        3,
+        5
+      ],
+      "cgpa": 3.4,
+      "other_credits": 4,
+      "interests": [
+        "software development",
+        "web and mobile applications"
+      ],
+      "strengths": [
+        "programming"
+      ],
+      "desired_credits": 17,
+      "requested": [],
+      "level": 3
+    },
+    "passed_courses": 22,
+    "rule_evidence": [
+      {
+        "source": "El-Lay7a.pdf — printed page 25",
+        "chunk_id": "pdf26_study_plan_1",
+        "similarity": 0.834
+      },
+      {
+        "source": "El-Lay7a.pdf — printed page 26",
+        "chunk_id": "pdf27_study_plan_1",
+        "similarity": 0.826
+      },
+      {
+        "source": "El-Lay7a.pdf — printed page 11",
+        "chunk_id": "pdf12_registration_rule_1",
+        "similarity": 0.825
+      }
+    ],
+    "profile_evidence": [
+      {
+        "source": "El-Lay7a.pdf — printed page 40",
+        "chunk_id": "pdf41_course_description_2_1",
+        "similarity": 0.877
+      },
+      {
+        "source": "El-Lay7a.pdf — printed page 26",
+        "chunk_id": "pdf27_study_plan_1",
+        "similarity": 0.857
+      },
+      {
+        "source": "El-Lay7a.pdf — printed page 40",
+        "chunk_id": "pdf41_course_description_3_1",
+        "similarity": 0.853
+      }
+    ],
+    "flags": [
+      "CGPA 3.4 >= 3.333: max raised to 21 credits (Article 10, printed page 8).",
+      "Only 15 of 17 target credits could be filled with eligible courses.",
+      "1 University Elective slot(s) (2 credits each) left open: the bylaw gives no list of university-elective courses, so none can be recommended.",
+      "Article 31 also lets faculty electives come from the mandatory courses of the other programs; those programs are not in the knowledge base, so they are not suggested.",
+      "Design assumption (not a bylaw rule): courses from levels above the student's next level are not suggested unless the student asks for them.",
+      "Design assumption (not a bylaw rule): electives are suggested only for the elective slots of the student's own next semester (study plan, printed pp. 24-26).",
+      "NOT CHECKED: which courses are offered this semester (Article 13-A).",
+      "NOT CHECKED: timetable conflicts (no timetable in the knowledge base).",
+      "Registration is valid only after academic-advisor approval (Article 12, printed page 9)."
+    ],
+    "accepted": [
+      {
+        "course": "02-24-03301 Intelligent Programming",
+        "credits": 3,
+        "reason": "it is in your study plan for this semester; all prerequisites passed",
+        "sources": [
+          "course description, printed page 50 [pdf51_course_description_6_1]",
+          "study plan, printed page 25"
+        ]
+      },
+      {
+        "course": "02-24-03302 Deep Learning",
+        "credits": 3,
+        "reason": "it is in your study plan for this semester; all prerequisites passed",
+        "sources": [
+          "course description, printed page 50 [pdf51_course_description_7_1]",
+          "study plan, printed page 25"
+        ]
+      },
+      {
+        "course": "02-24-03303 Modern Control Systems",
+        "credits": 3,
+        "reason": "it is in your study plan for this semester; all prerequisites passed",
+        "sources": [
+          "course description, printed page 50 [pdf51_course_description_8_1]",
+          "study plan, printed page 25"
+        ]
+      },
+      {
+        "course": "02-24-00305 Mobile Programming",
+        "credits": 3,
+        "reason": "fills one of your 2 faculty-elective slot(s) this semester (Article 31, printed page 16); strong match with your interests (similarity 0.89); all prerequisites passed",
+        "sources": [
+          "course description, printed page 40 [pdf41_course_description_2_1]",
+          "faculty-elective list (Article 31), printed page 16"
+        ]
+      },
+      {
+        "course": "02-24-00306 Web Programming",
+        "credits": 3,
+        "reason": "fills one of your 2 faculty-elective slot(s) this semester (Article 31, printed page 16); strong match with your interests (similarity 0.86); all prerequisites passed",
+        "sources": [
+          "course description, printed page 40 [pdf41_course_description_3_1]",
+          "faculty-elective list (Article 31), printed page 16"
+        ]
+      }
+    ],
+    "rejected": [
+      {
+        "course": "02-24-03304 Embedded Systems",
+        "reason": "Unmet prerequisite: Modern Control Systems (02-24-03303) (Article 13-C, printed page 9)."
+      },
+      {
+        "course": "02-24-00301 Software Engineering",
+        "reason": "Eligible, but all 2 faculty-elective slot(s) of this semester are already filled."
+      }
+    ],
+    "total_credits": 15,
+    "target_credits": 17,
+    "credit_limit": 21,
+    "generated_from": "printed report of the notebook run (cell 'Run the six students')"
+  }
+]

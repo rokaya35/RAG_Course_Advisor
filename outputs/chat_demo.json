@@ -1,0 +1,32 @@
+[
+  {
+    "student": "Student 1 - Normal, first year",
+    "question": "Why did you choose these courses for me?",
+    "answer": "Based on the context provided, Student 1 chose the following courses for you:\n\n1. **02-24-00109 Introduction to Artificial Intelligence** - This course aligns well with your studies as it focuses on artificial intelligence, which is a key area of interest for both you and your classmates.\n\n2. **02-24-00108 Data Structures and Algorithms** - These courses are relevant to your studies as they cover fundamental data structures and algorithm design, which are crucial skills in computer science.\n\n3. **02-24-00106 Probability and Statistics I** - This course is beneficial for understanding probability theory and statistics, which are essential for many fields including machine learning and data analysis.\n\n4. **02-24-00107 Discrete Structures** - While not directly related to your studies, this course provides foundational knowledge in discrete mathematics, which can be useful in various areas of study.\n\n5. **02-24-00110 Programming II** - This course is suitable for those interested in software development and can help solidify your understanding of programming concepts.\n\n6. **Innovation & Entrepreneurship** - Although not directly related to your studies, this course could provide valuable insights into entrepreneurship and innovation, which might be of interest to you.\n\nThese courses are designed to complement your existing studies and prepare you for future challenges in the field of artificial intelligence and computing."
+  },
+  {
+    "student": "Student 2 - Unmet prerequisite",
+    "question": "Why can't I take Data Structures and Algorithms?",
+    "answer": "No. 02-24-00108 Data Structures and Algorithms: Unmet prerequisite: Programming I (02-24-00105) (Article 13-C, printed page 9)."
+  },
+  {
+    "student": "Student 3 - Too many credits",
+    "question": "Can I register 30 credit hours?",
+    "answer": "No. Your limit is 21 credits, so 30 credits is not allowed. CGPA 3.6 >= 3.333: max raised to 21 credits (Article 10, printed page 8)."
+  },
+  {
+    "student": "Student 4 - Second year, machine-learning interest",
+    "question": "Can I take Machine Learning this semester?",
+    "answer": "No. 02-24-00205 Machine Learning: Eligible, but adding it would exceed the credit target of 17."
+  },
+  {
+    "student": "Student 5 - Course not in knowledge base",
+    "question": "Can I register course 02-24-09999?",
+    "answer": "No. 02-24-09999 is not in the knowledge base, so it cannot be checked and I will not recommend it. Please ask your academic advisor."
+  },
+  {
+    "student": "Student 6 - Third year, faculty electives",
+    "question": "Which electives did you pick for me and why?",
+    "answer": "Based on the provided context, the student has chosen the following electives:\n\n1. **Software Engineering** - This is an eligible elective that aligns well with the student's interests in software development and web and mobile applications.\n\n2. **Embedded Systems** - Although this is not listed as an eligible elective, it fits within the student's interest in embedded systems programming and is considered a strong match with their current schedule.\n\nBoth of these electives meet the criteria of being eligible and aligned with the student's interests. The student has successfully completed the required number of credits (17) and is currently enrolled in the second semester of the program."
+  }
+]

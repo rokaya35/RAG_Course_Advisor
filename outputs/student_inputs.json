@@ -1,0 +1,183 @@
+[
+  {
+    "name": "Student 1 - Normal, first year",
+    "next": [
+      1,
+      2
+    ],
+    "cgpa": 3.2,
+    "passed": [
+      "02-24-00101",
+      "02-24-00102",
+      "02-24-00103",
+      "02-24-00104",
+      "02-24-00105",
+      "02-00-000XX:Critical Thinking"
+    ],
+    "interests": [
+      "artificial intelligence",
+      "data"
+    ],
+    "strengths": [
+      "math"
+    ],
+    "desired_credits": 17,
+    "requested": [],
+    "level": 1
+  },
+  {
+    "name": "Student 2 - Unmet prerequisite",
+    "next": [
+      1,
+      2
+    ],
+    "cgpa": 2.8,
+    "passed": [
+      "02-24-00101",
+      "02-24-00102",
+      "02-24-00103",
+      "02-24-00104",
+      "02-00-000XX:Critical Thinking"
+    ],
+    "interests": [
+      "algorithms"
+    ],
+    "strengths": [],
+    "desired_credits": 15,
+    "requested": [
+      "02-24-00108"
+    ],
+    "level": 1
+  },
+  {
+    "name": "Student 3 - Too many credits",
+    "next": [
+      1,
+      2
+    ],
+    "cgpa": 3.6,
+    "passed": [
+      "02-24-00101",
+      "02-24-00102",
+      "02-24-00103",
+      "02-24-00104",
+      "02-24-00105",
+      "02-00-000XX:Critical Thinking"
+    ],
+    "interests": [
+      "programming"
+    ],
+    "strengths": [
+      "programming"
+    ],
+    "desired_credits": 30,
+    "requested": [],
+    "level": 1
+  },
+  {
+    "name": "Student 4 - Second year, machine-learning interest",
+    "next": [
+      2,
+      3
+    ],
+    "cgpa": 3.0,
+    "passed": [
+      "02-24-00101",
+      "02-24-00102",
+      "02-24-00103",
+      "02-24-00104",
+      "02-24-00105",
+      "02-00-000XX:Critical Thinking",
+      "02-24-00106",
+      "02-24-00107",
+      "02-24-00108",
+      "02-24-00109",
+      "02-24-00110",
+      "02-00-000XX:Innovation & Entrepreneurship"
+    ],
+    "interests": [
+      "machine learning",
+      "data"
+    ],
+    "strengths": [
+      "programming"
+    ],
+    "desired_credits": 17,
+    "requested": [],
+    "level": 2
+  },
+  {
+    "name": "Student 5 - Course not in knowledge base",
+    "next": [
+      2,
+      3
+    ],
+    "cgpa": 2.5,
+    "passed": [
+      "02-24-00101",
+      "02-24-00102",
+      "02-24-00103",
+      "02-24-00104",
+      "02-24-00105",
+      "02-00-000XX:Critical Thinking",
+      "02-24-00106",
+      "02-24-00107",
+      "02-24-00108",
+      "02-24-00109",
+      "02-24-00110",
+      "02-00-000XX:Innovation & Entrepreneurship"
+    ],
+    "interests": [
+      "security"
+    ],
+    "strengths": [],
+    "desired_credits": 15,
+    "requested": [
+      "02-24-09999"
+    ],
+    "level": 2
+  },
+  {
+    "name": "Student 6 - Third year, faculty electives",
+    "next": [
+      3,
+      5
+    ],
+    "cgpa": 3.4,
+    "passed": [
+      "02-24-00101",
+      "02-24-00102",
+      "02-24-00103",
+      "02-24-00104",
+      "02-24-00105",
+      "02-00-000XX:Critical Thinking",
+      "02-24-00106",
+      "02-24-00107",
+      "02-24-00108",
+      "02-24-00109",
+      "02-24-00110",
+      "02-00-000XX:Innovation & Entrepreneurship",
+      "02-24-00201",
+      "02-24-00202",
+      "02-24-00203",
+      "02-24-03201",
+      "02-24-03202",
+      "02-24-00204",
+      "02-24-00205",
+      "02-24-00206",
+      "02-24-03203",
+      "02-24-03204"
+    ],
+    "other_credits": 4,
+    "interests": [
+      "software development",
+      "web and mobile applications"
+    ],
+    "strengths": [
+      "programming"
+    ],
+    "desired_credits": 17,
+    "requested": [],
+    "level": 3
+  }
+]
