@@ -1,0 +1,55 @@
+﻿code,name,credits,lecture,practical,prereqs,level,semester,kind,pdf_page,printed_page,course_id
+02-24-00101,Linear Algebra,3,2,1,,1,1,core,25,24,02-24-00101
+02-24-00102,Calculus,3,2,1,,1,1,core,25,24,02-24-00102
+02-24-00103,Introduction to Computer Systems,3,2,1,,1,1,core,25,24,02-24-00103
+02-24-00104,Introduction to Data Sciences,3,2,1,,1,1,core,25,24,02-24-00104
+02-24-00105,Programming I,3,2,1,,1,1,core,25,24,02-24-00105
+02-00-000XX,Critical Thinking,2,2,0,,1,1,core,25,24,02-00-000XX:Critical Thinking
+02-24-00106,Probability and Statistics I,3,2,1,,1,2,core,25,24,02-24-00106
+02-24-00107,Discrete Structures,3,2,1,,1,2,core,25,24,02-24-00107
+02-24-00108,Data Structures and Algorithms,3,2,1,02-24-00105,1,2,core,25,24,02-24-00108
+02-24-00109,Introduction to Artificial Intelligence,3,2,1,02-24-00103,1,2,core,25,24,02-24-00109
+02-24-00110,Programming II,3,2,1,02-24-00105,1,2,core,25,24,02-24-00110
+02-00-000XX,Innovation & Entrepreneurship,2,2,0,,1,2,core,25,24,02-00-000XX:Innovation & Entrepreneurship
+02-24-00201,Probability and Statistics II,3,2,1,02-24-00106,2,3,core,25,24,02-24-00201
+02-24-00202,Introduction to Databases,3,2,1,02-24-00105,2,3,core,25,24,02-24-00202
+02-24-00203,Numerical Computations,3,2,1,02-24-00101,2,3,core,25,24,02-24-00203
+02-24-03201,Smart Systems and Computational,3,2,1,02-24-00109,2,3,core,25,24,02-24-03201
+02-24-03202,Operations Research,3,2,1,02-24-00106,2,3,core,25,24,02-24-03202
+02-24-00204,Cloud Computing,3,2,1,02-24-00108,2,4,core,26,25,02-24-00204
+02-24-00205,Machine Learning,3,2,1,02-24-00109,2,4,core,26,25,02-24-00205
+02-24-00206,Data Mining and Analytics,3,2,1,02-24-00201,2,4,core,26,25,02-24-00206
+02-24-03203,Pattern Recognition,3,2,1,"02-24-00101, 02-24-00106",2,4,core,26,25,02-24-03203
+02-24-03204,Neural Networks,3,2,1,02-24-00109,2,4,core,26,25,02-24-03204
+02-24-03205,Field Training I,2,,,,2,Summer,summer,26,25,02-24-03205
+02-24-03301,Intelligent Programming,3,2,1,02-24-00105,3,5,core,26,25,02-24-03301
+02-24-03302,Deep Learning,3,2,1,02-24-03204,3,5,core,26,25,02-24-03302
+02-24-03303,Modern Control Systems,3,2,1,02-24-00101,3,5,core,26,25,02-24-03303
+02-24-03304,Embedded Systems,3,2,1,02-24-03303,3,6,core,26,25,02-24-03304
+02-24-03305,Computer Vision,3,2,1,02-24-00109,3,6,core,26,25,02-24-03305
+02-24-03306,AI Security Issues,3,2,1,02-24-00109,3,6,core,26,25,02-24-03306
+02-24-03307,Field Training II,2,,,,3,Summer,summer,26,25,02-24-03307
+02-24-03401,AI Platforms,3,2,1,02-24-00109,4,7,core,27,26,02-24-03401
+02-24-03402,Internet of Things I,3,2,1,02-24-03304,4,7,core,27,26,02-24-03402
+02-24-03403,Natural Language Processing,3,2,1,02-24-00205,4,7,core,27,26,02-24-03403
+02-24-03404,Project I,3,2,1,,4,7,core,27,26,02-24-03404
+02-24-03405,Reinforcement Learning,3,2,1,02-24-03202,4,8,core,27,26,02-24-03405
+02-24-03406,AI for Robotics,3,2,1,02-24-03304,4,8,core,27,26,02-24-03406
+02-24-03407,Visual Recognition,3,2,1,02-24-03305,4,8,core,27,26,02-24-03407
+02-24-03408,Project II,3,2,1,,4,8,core,27,26,02-24-03408
+02-24-03409,Speech Recognition,3,2,1,02-24-00204,,,elective,27,26,02-24-03409
+02-24-03410,Natural Language Understanding,3,2,1,02-24-03403,,,elective,27,26,02-24-03410
+02-24-03411,Embedded Machine Learning,3,2,1,"02-24-00205, 02-24-03304",,,elective,27,26,02-24-03411
+02-24-03412,Intelligence Technology Trends,3,2,1,,,,elective,27,26,02-24-03412
+02-24-03413,Internet of Things II,3,2,1,02-24-03402,,,elective,27,26,02-24-03413
+02-24-03414,Knowledge-Base AI,3,2,1,02-24-00205,,,elective,27,26,02-24-03414
+02-24-03415,Virtual Reality,3,2,1,02-24-04401,,,elective,27,26,02-24-03415
+02-24-03416,Game Theory,3,2,1,02-24-03202,,,elective,27,26,02-24-03416
+02-24-00301,Software Engineering,3,2,1,02-24-00110,,,faculty_elective,17,16,02-24-00301
+02-24-00302,Systems Analysis and Design,3,2,1,,,,faculty_elective,17,16,02-24-00302
+02-24-00303,Algorithm Design,3,2,1,02-24-00108,,,faculty_elective,17,16,02-24-00303
+02-24-00304,Distributed Processing,3,2,1,"02-24-00103, 02-24-00108",,,faculty_elective,17,16,02-24-00304
+02-24-00305,Mobile Programming,3,2,1,02-24-00105,,,faculty_elective,17,16,02-24-00305
+02-24-00306,Web Programming,3,2,1,02-24-00105,,,faculty_elective,17,16,02-24-00306
+02-24-00307,Operating Systems,3,2,1,"02-24-00103, 02-24-00105",,,faculty_elective,17,16,02-24-00307
+02-24-00308,Computer Networks,3,2,1,"02-24-00103, 02-24-00105",,,faculty_elective,17,16,02-24-00308
